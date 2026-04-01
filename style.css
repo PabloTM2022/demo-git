@@ -1,0 +1,12 @@
+body{
+    background-color: grey;
+    
+}
+
+h1 {
+    color: chartreuse;
+}
+button#btn{
+    border-radius: 10px;
+    background-color: blue;
+}
